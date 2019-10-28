@@ -6,9 +6,10 @@
 
 ## Footer
 
-Stay connect and up-to-date:
+**Stay connected and up-to-date:**
 
-- Twitter
-- Flickr
-- Facebook
-- Vimeo
+- [Twitter](https://twitter.com/multipack)
+- [Flickr](https://www.flickr.com/groups/multipack)
+- [Facebook](https://www.facebook.com/groups/multipack/)
+- [Vimeo](https://vimeo.com/multipack)
+- [Github](https://github.com/multipack)
